@@ -23,5 +23,29 @@ It will not do anything with order and payment.
 It will not do anything with order and scholarship.
    ## Schema
 
+Goals: 
+1- paid course 
+2- collect payment
+5- Give scholarship
+3- payment gateway
+4 Any payment gateway
+
+Background:Before starting 
+  upi 
+
+Assumption:
+  1- Ekstep bank
+  2- pay only for 1 at a time
+  3- Security
+    1: https
+
+Proposal:
+
+Design: 
+  Server to Server
+
+  Client to Server
+    
+
 
    
