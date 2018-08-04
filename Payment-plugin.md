@@ -14,12 +14,18 @@ To develop a payment plugin for Sunbird which would enable the organisations pro
     * Accept only Indian currency
     * Accept amount in paisa 
 # Proposal
-    * We divided into several plugin.
+    * We divided into several plugins.
        * Shopping cart plugin
        * Payment plugin
        * Payment provider plugin
 
 # Design
+  ## Collect payment
+    There are two way to collect payment
+      * Server-2-Server (https://www.websequencediagrams.com/#open=403388)
+      * Client-2-Server (https://www.websequencediagrams.com/#open=403646)
+  ## Scholarship
+      * Server-2-Server (https://www.websequencediagrams.com/#open=403410)
 
 # UX
 
