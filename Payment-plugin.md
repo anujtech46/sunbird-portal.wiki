@@ -12,7 +12,9 @@ To develop a payment plugin for Sunbird which would enable the organisations pro
 # Assumptions
     * We can purchase one item at a time.
     * Accept only Indian currency
-    * Accept amount in paisa 
+    * Accept amount in paisa
+    * Verify user token with keycloak SSO.
+
 # Proposal
     * We divided into several plugins.
        * Shopping cart plugin
@@ -27,6 +29,13 @@ To develop a payment plugin for Sunbird which would enable the organisations pro
   ## Scholarship
       * Server-2-Server (https://www.websequencediagrams.com/#open=403410)
 
+  ## Security
+      * Https
+      * JWT token
+      * keyCloak user token
+  ## Privacy
+      * Payment detail (We are not storing any payment detail in DB as well as logs)
+      * User identity (We are storing the only sunbird'ids in logs)
 # UX
 
 # Question
