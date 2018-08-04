@@ -10,8 +10,14 @@ To develop a payment plugin for Sunbird which would enable the organisations pro
 # Background
 
 # Assumptions
-
+    * We can purchase one item at a time.
+    * Accept only Indian currency
+    * Accept amount in paisa 
 # Proposal
+    * We divided into several plugin.
+       * Shopping cart plugin
+       * Payment plugin
+       * Payment provider plugin
 
 # Design
 
