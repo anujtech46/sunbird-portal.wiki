@@ -30,5 +30,6 @@ To develop a payment plugin for Sunbird which would enable the organisations pro
 # UX
 
 # Question
+    * How we have to handle failure case. Suppose we are getting the response from payment provider, But update status in DB failed.
 
 # Not Doing
