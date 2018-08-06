@@ -24,10 +24,10 @@ To develop a payment plugin for Sunbird which would enable the organisations pro
 # Design
   ## Collect payment
     There are two way to collect payment
-[Server -2- Server] (https://www.websequencediagrams.com/#open=403388)
-[Client-2-Server] (https://www.websequencediagrams.com/#open=403646)
+* [Server -2- Server] (https://www.websequencediagrams.com/#open=403388)
+* [Client-2-Server] (https://www.websequencediagrams.com/#open=403646)
   ## Scholarship
-[Server-2-Server] (https://www.websequencediagrams.com/#open=403410)
+* [Server-2-Server] (https://www.websequencediagrams.com/#open=403410)
   ## Security
       * Https
       * JWT token
