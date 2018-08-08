@@ -24,7 +24,7 @@ To develop a payment plugin for Sunbird which would enable the organisations pro
 # Design
   ## Collect payment
     There are two way to collect payment
-* [Server -2- Server] (https://www.websequencediagrams.com/#open=403388)
+* [Server -2- Server] (https://www.websequencediagrams.com/?lz=dGl0bGUgc2VydmVyLTItAAMGIENvbGxlY3QgcGF5bWVudCBmbG93CgpOb2RlanMgLT4gREI6IEluc2VyABkKZGF0YSB3aXRoIHN0YXR1cyAKREIgLT4gAC8GOiBTdWNjZXNzL0ZhaWx1ZXIAQgtQAF4HR2F0ZXdheTogSW5pdGlhdGUAdglyZXF1ZXN0IChJZiBzAEIGcykKICAgACwQAGUMUmVzcG9uc2UgKABZCGkAUQdkIG9yIG5vdCkKbm90ZSByaWdodCBvZgCBJAcAUwVJZiBzb21laG93IG5vdCBhYmxlIHRvIGdldCByAFEHAHsFd2l0aGluIGVsYXBzZSB0aW1lKDUgbWluKS4gV2Ugd2lsbCBjYWxsIGdldACBKwUAghUHYXBpAEcIdGhlAIIrBwplbmQgbm90ZQCCAhogOiBHZXQgUwCCXQUoaWYAbQUgaXMgbW9yZSB0aGFuIDVtaW4pCgCCCBAAgn0NAIMaBnJlc3VsdACDRg9VcGRhdACBCAkAgzYMIACDOQpmAIM-BQCCIxppZiBkYiBvcGVyYXRpb24gZmFpbGVkIHdlIHB1AIQiB2luIACCCgZvbWUgZmlsZSBhbmQgdQByDCB1c2luZyBjcm9uIGpvYgCCFAoAgUwRAIEYDENhbGxiYWNrIEFQSSAoAIFkB29mAINxCwCERgcAg0c2YwBYBwCCUIEtAINXJSAAg3QJAIRYBgCHKBcAg3cFcgCDAnsK&s=roundgreen)
 * [Client-2-Server] (https://www.websequencediagrams.com/#open=403646)
   ## Scholarship
 * [Server-2-Server] (https://www.websequencediagrams.com/#open=403410)
