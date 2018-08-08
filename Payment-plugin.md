@@ -2,9 +2,9 @@
 
 To develop a payment plugin for Sunbird which would enable the organisations providing the course to 
 
-   * Collect payment for courses through UPI payment address or other means like credit card, debit card or netbanking.
-   * Provide the ability for institutions to sponsor scholarships for students who successfully complete a paid course
-   * Integrate with any payment provider such as a bank or a payment gateway
+* Collect payment for courses through UPI payment address or other means like credit card, debit card or netbanking.
+* Provide the ability for institutions to sponsor scholarships for students who successfully complete a paid course
+* Integrate with any payment provider such as a bank or a payment gateway
 
 
 # Background
