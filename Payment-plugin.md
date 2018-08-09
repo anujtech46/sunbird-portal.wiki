@@ -38,7 +38,7 @@ There are two different modes of collecting a payment -
 
 ### [Server-2-Gateway] (https://tinyurl.com/y8qc554f)
 
-### [Client-2-Gateway] (https://tinyurl.com/y8v82j7w)
+### [Client-2-Gateway] (https://tinyurl.com/ycjv7jvk)
 
 ### Failure handling
     * How we have to handle failure case. Suppose we are getting the response from payment provider, But update status in DB failed.
