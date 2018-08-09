@@ -40,9 +40,14 @@ There are two different modes of collecting a payment -
 
 ### [Client-2-Gateway] (https://tinyurl.com/ycjv7jvk)
 
-### Failure handling
-    * How we have to handle failure case. Suppose we are getting the response from payment provider, But update status in DB failed.
 
+### Failure handling
+ * [Server-2-Gateway]
+    * If the failure happens between step 1-6. User can restart the payment.
+    * If the failure happens between step 8-9. <https://www.tinyurl.com/y9qxeb78>
+    * If the failure happens in step 10 <Let's discuss>
+    * If the failure happens between 11-14. We store the orderId with status in file, and update the status 
+using cron job.
 
 ## Scholarship
 * [Server-2-Server] (https://www.websequencediagrams.com/#open=403410)
