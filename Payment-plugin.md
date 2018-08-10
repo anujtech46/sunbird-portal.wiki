@@ -40,11 +40,16 @@ There are two different modes of collecting a payment -
  * Failure handling
     * If the failure happens between step 1-6. The user can restart the payment.
     * If the failure happens between step 8-9. <https://www.tinyurl.com/y9qxeb78>
-    * If the failure happens in step 10 <Let's discuss>
+    * If the failure happens in step 10. <Need suggention>
     * If the failure happens between 11-14. We store the order id with status in the file and update the status using cron job.
 
 ### Server-2-Gateway
- * Workflow: (https://tinyurl.com/y9ml98rb)
+ * Workflow: (https://tinyurl.com/yc3ohnm6)
+ * Failure handling
+    * If the failure happens between step 1-11. The user can restart the payment.
+    * If the failure happens between step 12-14.<Need suggention>
+    * If the failure happens between step 15-16.<Need suggention>
+    * If the failure happens between 17-18 and 21-22. We store the order id with status in the file and update the status using cron job.
 
 
 ## Scholarship
