@@ -24,8 +24,8 @@ Some assumptions are made for this plugin at the present time. These are
     
 We divided the functionality into different plugins to maximize the ability to compose plugins.
     1. *Shopping cart plugin* which maintains the state of what a student wishes to purchase
-    1. *Payment plugin* which manages the state of one or more payments against an order
-    1. *Provider plugin* which manages the transaction with the payment gateway or bank
+    2. *Payment plugin* which manages the state of one or more payments against an order
+    3. *Provider plugin* which manages the transaction with the payment gateway or bank
 
 # Design
 
@@ -53,7 +53,12 @@ There are two different modes of collecting a payment -
 
 
 ## Scholarship
-* [Server-2-Server] (https://www.websequencediagrams.com/#open=403410)
+ * Workflow: (https://tinyurl.com/yac7hj28)
+ * Failure handling
+    * If the failure happens between step 1-11. The user can restart the payment.
+    * If the failure happens between step 12-14.<Need suggention>
+    * If the failure happens between step 15-16.<Need suggention>
+    * If the failure happens between 17-18 and 21-22. We store the order id with status in the file and update the status using cron job.
 
 ## Interfaces
     
